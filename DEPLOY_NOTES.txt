@@ -1,0 +1,10 @@
+# Quick deploy steps (push to your GitHub and deploy to Vercel)
+
+git init
+git add .
+git commit -m "Initial commit - mlbb-funny-gen"
+git branch -M main
+git remote add origin https://github.com/myokyawthet1996/mlbb-funny-gen.git
+git push -u origin main
+
+# Then go to https://vercel.com/ and import the GitHub repo. Vercel will detect Next.js.
